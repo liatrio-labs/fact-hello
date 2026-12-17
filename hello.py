@@ -1,4 +1,4 @@
-"""A tiny hello-world app used to demo millwright."""
+"""A tiny hello-world app used to demo fact."""
 
 import sys
 
